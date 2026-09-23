@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "P38JPQ263G.lukaswyss.militio",
+        "paths": [ "/g/*" ]
+      }
+    ]
+  }
+}
