@@ -4,27 +4,64 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Militio</title>
+<meta name="description" content="Militio ist eine App für Schweizer Armeeangehörige: Grade und Abzeichen lernen, Guides nachschlagen, Notizen führen und die eigene Gruppe organisieren.">
 <style>
   :root { color-scheme: light dark; }
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-         margin: 0; min-height: 100vh; display: grid; place-items: center;
-         background: #f2f2f7; color: #1c1c1e; padding: 24px; }
-  @media (prefers-color-scheme: dark) { body { background:#000; color:#f2f2f7 } .card{background:#1c1c1e!important} }
-  .card { background:#fff; border-radius:20px; padding:32px 28px; max-width:420px; width:100%;
-          box-shadow:0 2px 20px rgba(0,0,0,.08) }
-  h1 { font-size:24px; margin:0 0 12px }
-  p { font-size:15px; line-height:1.6; color:#636366; margin:0 0 12px }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+         margin:0 auto; max-width:640px; padding:48px 24px 80px; line-height:1.6;
+         background:#f2f2f7; color:#1c1c1e }
+  @media (prefers-color-scheme: dark){ body{background:#000;color:#f2f2f7} .card{background:#1c1c1e!important} }
+  .card { background:#fff; border-radius:20px; padding:28px 24px; margin-bottom:20px;
+          box-shadow:0 2px 20px rgba(0,0,0,.06) }
+  h1 { font-size:30px; margin:0 0 6px }
+  h2 { font-size:18px; margin:0 0 10px }
+  p  { font-size:15px; color:#636366; margin:0 0 12px }
   @media (prefers-color-scheme: dark){ p{color:#98989d} }
   a { color:#d52b1e }
+  ul { font-size:15px; color:#636366; padding-left:20px; margin:0 }
+  @media (prefers-color-scheme: dark){ ul{color:#98989d} }
+  li { margin-bottom:6px }
   .small { font-size:13px }
+  .lead { font-size:17px; color:inherit }
 </style>
 </head>
 <body>
-  <div class="card">
-    <h1>Militio</h1>
-    <p>Eine App für Schweizer Armeeangehörige: Grade und Abzeichen lernen, Guides nachschlagen, Notizen führen und die eigene Gruppe organisieren.</p>
-    <p><a href="datenschutz.html">Datenschutzerklärung</a></p>
-    <p class="small">Militio ist eine private App und weder von der Schweizer Armee noch vom VBS herausgegeben oder geprüft.</p>
-  </div>
+
+<h1>Militio</h1>
+<p class="lead">Eine App für Schweizer Armeeangehörige.</p>
+
+<div class="card">
+  <h2>Was drin ist</h2>
+  <ul>
+    <li>Grade und Abzeichen lernen, mit einem Kartensystem, das sich merkt, was noch nicht sitzt</li>
+    <li>Guides zum Nachschlagen: Notfallnummern, Erste Hilfe, Waffensicherheit, Hierarchie, Militär-ABC, NATO-Alphabet</li>
+    <li>Belegte Fakten zur Schweizer Armee, jeder mit Quelle</li>
+    <li>Die eigene Gruppe organisieren: Verlauf, Notizen, Aufgaben, Wetter am Übungsort</li>
+    <li>Notizen und Notfallkontakte, die auf dem Gerät bleiben</li>
+  </ul>
+</div>
+
+<div class="card" id="support">
+  <h2>Hilfe und Kontakt</h2>
+  <p>Etwas funktioniert nicht, eine Angabe stimmt nicht mehr, oder dir fehlt etwas?
+     Schreib mir — am einfachsten direkt aus der App unter
+     <strong>Einstellungen&nbsp;▸&nbsp;Über&nbsp;▸&nbsp;Fehler melden</strong>, dann sind
+     Version und Gerät schon eingetragen.</p>
+  <p>Sonst per Mail an
+     <a href="mailto:lukas.wyss06@bluewin.ch?subject=Militio">lukas.wyss06@bluewin.ch</a>.
+     Ich antworte, sobald ich dazu komme — das hier ist ein Feierabendprojekt, kein Support-Team.</p>
+</div>
+
+<div class="card">
+  <h2>Datenschutz</h2>
+  <p>Militio funktioniert ohne Konto. Ein Konto brauchst du nur für Gruppen, und erst
+     dann werden überhaupt Daten übertragen. Die Server stehen in Zürich. Es gibt kein
+     Tracking und keine Werbung.</p>
+  <p><a href="datenschutz.html">Vollständige Datenschutzerklärung</a></p>
+</div>
+
+<p class="small">Militio ist eine private App und weder von der Schweizer Armee noch vom VBS
+herausgegeben oder geprüft.</p>
+
 </body>
 </html>
