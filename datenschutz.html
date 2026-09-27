@@ -18,7 +18,7 @@
  th { background:rgba(127,127,127,.12) }
 </style></head><body>
 <h1>Datenschutzerklärung Militio</h1>
-<p><strong>Stand: 22. September 2026</strong></p>
+<p><strong>Stand: 27. September 2026</strong></p>
 <h2>Das Wichtigste in Kürze</h2>
 <ul>
 <li>Militio funktioniert ohne Konto. Quiz, Guides, Notizen und das Namensschild brauchen keine Anmeldung und keine Internetverbindung.</li>
@@ -60,6 +60,7 @@
 <li>wer Mitglied ist, wer Kommandant (Admin) ist und wann jemand beigetreten ist</li>
 <li>Notizen der Gruppe: Titel, Text und ob sie für alle oder nur für Admins sichtbar sind</li>
 <li>Aufgaben der Gruppe: Titel, Notiz, Fälligkeitsdatum, Status und wem sie zugewiesen sind</li>
+<li>der Übungsort der Gruppe, sofern ein Admin einen einträgt: Gemeindename und Koordinaten. Das ist der Ort der Gruppe, nicht dein Standort; mehr dazu in Ziffer 5</li>
 </ul>
 <p><strong>Wer das sehen kann:</strong> die Mitglieder der jeweiligen Gruppe. Notizen, die du auf «Nur Admins» stellst, sehen ausschliesslich die Admins dieser Gruppe. Dein Profil mit Name, Grad und Funktion ist für die Mitglieder der Gruppen sichtbar, in denen du bist.</p>
 <p><strong>Dein Benutzerschlüssel ist das nicht.</strong> Er wird niemandem angezeigt und auch nicht deinen Gruppenmitgliedern. Du entscheidest selbst, wem du ihn zeigst, indem du ihn in den Einstellungen aufrufst. Wer ihn kennt, kann dich einer Gruppe hinzufügen; gib ihn darum nur an Personen weiter, denen du das zutraust.</p>
@@ -76,7 +77,8 @@
 <p>Die Server werden von <strong>Supabase</strong> betrieben, auf Infrastruktur von Amazon Web Services in der Region Zürich (<code>eu-central-2</code>). Deine Daten werden also in der Schweiz gespeichert und verarbeitet.</p>
 <p>Supabase ist für uns ein Auftragsbearbeiter: Das Unternehmen bearbeitet die Daten nur in unserem Auftrag und nicht für eigene Zwecke.</p>
 <p><strong>Wetterdaten.</strong> Trägt ein Admin für eine Gruppe einen Ort ein, holt die App dafür die Wettervorhersage bei <strong>Open-Meteo</strong> (open-meteo.com). Dabei werden ausschliesslich die Koordinaten dieses Orts übermittelt, also des eingetragenen Waffenplatzes oder der Kaserne. Es geht kein Konto, keine Kennung und kein Hinweis darauf mit, wer die Abfrage auslöst.</p>
-<p><strong>Dein eigener Standort wird nie verwendet.</strong> Der Ortsname wird auf deinem Gerät von Apple aufgelöst; die App verlangt keinen Zugriff auf deinen Standort und kann ihn nicht abfragen. Ist für eine Gruppe kein Ort eingetragen, findet überhaupt keine Wetterabfrage statt.</p>
+<p><strong>Ortssuche.</strong> Damit ein Admin nur Orte einträgt, die es wirklich gibt, schlägt die App während des Tippens Gemeinden aus dem amtlichen Verzeichnis vor. Die Vorschläge kommen vom Suchdienst von <strong>swisstopo</strong>, dem Bundesamt für Landestopografie (<code>api3.geo.admin.ch</code>). Übermittelt wird dabei nur das, was gerade im Suchfeld steht, ohne Konto und ohne Kennung.</p>
+<p><strong>Dein eigener Standort wird nie verwendet.</strong> Die App verlangt keinen Zugriff auf deinen Standort und kann ihn nicht abfragen; es gibt dafür nicht einmal einen Berechtigungsdialog. Ist für eine Gruppe kein Ort eingetragen, findet weder eine Wetterabfrage noch eine Ortssuche statt.</p>
 <h2>6. Berechtigungen auf deinem Gerät</h2>
 <ul>
 <li><strong>Kamera</strong> (freiwillig): nur zum Scannen von QR-Codes von Gruppen und Benutzerschlüsseln. Es werden keine Bilder aufgenommen oder gespeichert; die Kamera liefert nur den erkannten Code.</li>
